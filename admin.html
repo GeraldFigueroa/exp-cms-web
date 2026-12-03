@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administración | Blogs UNAH</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="index.html">Blogs UNAH</a>
+      <nav aria-label="Navegación principal">
+        <ul class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="dashboard.html">Mi panel</a></li>
+          <li><a href="admin.html" aria-current="page">Administración</a></li>
+          <li><a href="perfil.html">Mi perfil</a></li>
+          <li><a href="index.html">Salir</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="contenedor">
+    <h1>Administración</h1>
+
+    <div class="pestanas">
+      <a class="boton boton-secundario" href="#usuarios">Usuarios</a>
+      <a class="boton boton-secundario" href="#articulos">Artículos</a>
+      <a class="boton boton-secundario" href="#categorias">Categorías</a>
+    </div>
+
+    <section id="usuarios">
+      <h2>Usuarios</h2>
+      <div class="tabla-contenedor">
+        <table class="tabla">
+          <caption class="solo-lectores">Lista de usuarios</caption>
+          <thead>
+            <tr>
+              <th scope="col">Usuario</th>
+              <th scope="col">Rol</th>
+              <th scope="col">Estado</th>
+              <th scope="col">Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Administrador (tú)<br><span class="meta">admin@cms.unah.edu.hn</span></td>
+              <td><select aria-label="Rol de Administrador" disabled><option>Administrador</option></select></td>
+              <td><span class="insignia insignia-publicado">Activo</span></td>
+              <td class="acciones"><button type="button" class="boton boton-secundario boton-pequeno" disabled>Desactivar</button></td>
+            </tr>
+            <tr>
+              <td>Autor UNAH<br><span class="meta">autor@cms.unah.edu.hn</span></td>
+              <td>
+                <select aria-label="Rol de Autor UNAH">
+                  <option>Lector</option><option selected>Autor</option><option>Administrador</option>
+                </select>
+              </td>
+              <td><span class="insignia insignia-publicado">Activo</span></td>
+              <td class="acciones"><button type="button" class="boton boton-secundario boton-pequeno">Desactivar</button></td>
+            </tr>
+            <tr>
+              <td>Lector Demo<br><span class="meta">lector@cms.unah.edu.hn</span></td>
+              <td>
+                <select aria-label="Rol de Lector Demo">
+                  <option selected>Lector</option><option>Autor</option><option>Administrador</option>
+                </select>
+              </td>
+              <td><span class="insignia insignia-borrador">Desactivado</span></td>
+              <td class="acciones"><button type="button" class="boton boton-secundario boton-pequeno">Activar</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="articulos">
+      <h2>Artículos</h2>
+      <div class="tabla-contenedor">
+        <table class="tabla">
+          <caption class="solo-lectores">Lista de artículos de todos los autores</caption>
+          <thead>
+            <tr>
+              <th scope="col">Título</th>
+              <th scope="col">Autor</th>
+              <th scope="col">Estado</th>
+              <th scope="col">Acciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Introducción a Node.js para principiantes</td>
+              <td>Autor UNAH</td>
+              <td><span class="insignia insignia-publicado">Publicado</span></td>
+              <td class="acciones">
+                <button type="button" class="boton boton-secundario boton-pequeno">Despublicar</button>
+                <button type="button" class="boton boton-peligro boton-pequeno">Eliminar</button>
+              </td>
+            </tr>
+            <tr>
+              <td>Diseño responsive sin frameworks</td>
+              <td>María López</td>
+              <td><span class="insignia insignia-publicado">Publicado</span></td>
+              <td class="acciones">
+                <button type="button" class="boton boton-secundario boton-pequeno">Despublicar</button>
+                <button type="button" class="boton boton-peligro boton-pequeno">Eliminar</button>
+              </td>
+            </tr>
+            <tr>
+              <td>Borrador: Probando APIs con Postman</td>
+              <td>Autor UNAH</td>
+              <td><span class="insignia insignia-borrador">Borrador</span></td>
+              <td class="acciones">
+                <button type="button" class="boton boton-secundario boton-pequeno">Publicar</button>
+                <button type="button" class="boton boton-peligro boton-pequeno">Eliminar</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="categorias">
+      <h2>Categorías</h2>
+      <div class="caja">
+        <ul>
+          <li>Desarrollo Web</li>
+          <li>Bases de Datos</li>
+          <li>Diseño</li>
+          <li>Carrera</li>
+        </ul>
+        <form method="post" action="#">
+          <div class="campo">
+            <label for="nueva-categoria">Nueva categoría</label>
+            <input type="text" id="nueva-categoria" name="nombre" required minlength="3" maxlength="40">
+          </div>
+          <button type="submit" class="boton">Agregar categoría</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Proyecto de Desarrollo Web &middot; CMS de Blogs Multiusuario</p>
+    </div>
+  </footer>
+</body>
+</html>

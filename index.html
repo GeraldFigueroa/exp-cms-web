@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Blogs UNAH</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="index.html">Blogs UNAH</a>
+      <nav aria-label="Navegación principal">
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="login.html">Iniciar sesión</a></li>
+          <li><a href="registro.html">Registrarse</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="contenedor">
+    <section class="portada">
+      <h1>Últimos artículos</h1>
+      <p>Lee lo que publican los autores de la comunidad.</p>
+    </section>
+
+    <!-- Filtros: coinciden con los parámetros de GET /api/posts (q, category, sort) -->
+    <form class="filtros" role="search" method="get" action="index.html">
+      <div class="campo">
+        <label for="buscar">Buscar</label>
+        <input type="search" id="buscar" name="q" placeholder="Título o palabra clave">
+      </div>
+      <div class="campo">
+        <label for="categoria">Categoría</label>
+        <select id="categoria" name="category">
+          <option value="">Todas</option>
+          <option value="desarrollo-web">Desarrollo Web</option>
+            <option value="bases-de-datos">Bases de Datos</option>
+            <option value="diseno">Diseño</option>
+            <option value="carrera">Carrera</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label for="orden">Ordenar por</label>
+        <select id="orden" name="sort">
+          <option value="recent">Más recientes</option>
+          <option value="oldest">Más antiguos</option>
+        </select>
+      </div>
+      <button type="submit" class="boton">Buscar</button>
+    </form>
+
+    <p class="resultados-info">8 artículo(s) encontrado(s)</p>
+
+    <div class="lista-posts">
+      <article class="tarjeta">
+        <span class="etiqueta">Desarrollo Web</span>
+        <h2><a href="articulo.html">Introducción a Node.js para principiantes</a></h2>
+        <p>Qué es Node.js, cómo funciona el event loop y por qué es popular para crear APIs.</p>
+        <div class="meta">Por Autor UNAH &middot; 28 de noviembre de 2026 &middot; 12 me gusta</div>
+      </article>
+      <article class="tarjeta">
+        <span class="etiqueta">Desarrollo Web</span>
+        <h2><a href="articulo.html">Cómo construir una API REST con Express</a></h2>
+        <p>Rutas, controladores y servicios: una estructura limpia para tu primer proyecto.</p>
+        <div class="meta">Por Autor UNAH &middot; 25 de noviembre de 2026 &middot; 8 me gusta</div>
+      </article>
+      <article class="tarjeta">
+        <span class="etiqueta">Bases de Datos</span>
+        <h2><a href="articulo.html">MongoDB: primeros pasos con documentos</a></h2>
+        <p>Colecciones, documentos y consultas básicas explicadas con ejemplos sencillos.</p>
+        <div class="meta">Por Autor UNAH &middot; 20 de noviembre de 2026 &middot; 15 me gusta</div>
+      </article>
+      <article class="tarjeta">
+        <span class="etiqueta">Diseño</span>
+        <h2><a href="articulo.html">Diseño responsive sin frameworks</a></h2>
+        <p>Flexbox, grid y media queries son suficientes para adaptar tu sitio a cualquier pantalla.</p>
+        <div class="meta">Por María López &middot; 18 de noviembre de 2026 &middot; 21 me gusta</div>
+      </article>
+      <article class="tarjeta">
+        <span class="etiqueta">Diseño</span>
+        <h2><a href="articulo.html">Accesibilidad web: lo básico que debes cuidar</a></h2>
+        <p>Contraste, etiquetas en formularios y navegación con teclado para todas las personas.</p>
+        <div class="meta">Por María López &middot; 12 de noviembre de 2026 &middot; 9 me gusta</div>
+      </article>
+      <article class="tarjeta">
+        <span class="etiqueta">Desarrollo Web</span>
+        <h2><a href="articulo.html">Autenticación con JWT explicada paso a paso</a></h2>
+        <p>Cómo funciona un token, qué contiene y cómo protegemos rutas en el backend.</p>
+        <div class="meta">Por Autor UNAH &middot; 5 de noviembre de 2026 &middot; 18 me gusta</div>
+      </article>
+    </div>
+
+    <nav class="paginacion" aria-label="Paginación">
+      <button type="button" class="boton boton-secundario" disabled>Anterior</button>
+      <span>Página 1 de 2</span>
+      <button type="button" class="boton boton-secundario">Siguiente</button>
+    </nav>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Proyecto de Desarrollo Web &middot; CMS de Blogs Multiusuario</p>
+    </div>
+  </footer>
+</body>
+</html>
