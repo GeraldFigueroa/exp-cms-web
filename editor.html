@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Editor de artículo | Blogs UNAH</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="index.html">Blogs UNAH</a>
+      <nav aria-label="Navegación principal">
+        <ul class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="dashboard.html">Mi panel</a></li>
+          <li><a href="perfil.html">Mi perfil</a></li>
+          <li><a href="index.html">Salir</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="contenedor">
+    <p><a href="mis-posts.html">&larr; Volver a mis artículos</a></p>
+    <h1>Nuevo artículo</h1>
+
+    <form class="formulario" method="post" action="#">
+      <div class="campo">
+        <label for="titulo">Título</label>
+        <input type="text" id="titulo" name="title" required minlength="5" maxlength="120">
+      </div>
+
+      <div class="fila">
+        <div class="campo">
+          <label for="categoria">Categoría</label>
+          <select id="categoria" name="category" required>
+            <option value="">Selecciona una categoría</option>
+            <option value="desarrollo-web">Desarrollo Web</option>
+            <option value="bases-de-datos">Bases de Datos</option>
+            <option value="diseno">Diseño</option>
+            <option value="carrera">Carrera</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="etiquetas">Etiquetas</label>
+          <input type="text" id="etiquetas" name="tags" placeholder="nodejs, express, api">
+          <p class="ayuda">Separadas por comas (máximo 5).</p>
+        </div>
+      </div>
+
+      <div class="campo">
+        <label for="resumen">Resumen</label>
+        <textarea id="resumen" name="excerpt" maxlength="200"></textarea>
+        <p class="ayuda">Opcional, máximo 200 caracteres.</p>
+      </div>
+
+      <div class="campo">
+        <label for="contenido-articulo">Contenido</label>
+        <textarea id="contenido-articulo" name="content" rows="12" required minlength="20"></textarea>
+        <p class="ayuda">Separa los párrafos con una línea en blanco.</p>
+      </div>
+
+      <div class="botones-form">
+        <button type="submit" class="boton boton-secundario" name="estado" value="draft">Guardar borrador</button>
+        <button type="submit" class="boton" name="estado" value="published">Publicar</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Proyecto de Desarrollo Web &middot; CMS de Blogs Multiusuario</p>
+    </div>
+  </footer>
+</body>
+</html>
